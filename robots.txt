@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuriy1vbi.github.io/browser-ai-benchmarks-425/sitemap.xml
